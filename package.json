@@ -1,0 +1,25 @@
+{
+  "name": "storybook-vue-alias-subpath-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "check:resolve": "node check-resolve.mjs",
+    "related": "vitest related src/unrelated.ts --run --project storybook",
+    "related:button": "vitest related src/components/Button.vue --run --project storybook"
+  },
+  "dependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-vitest": "^11.0.2",
+    "@storybook/vue3-vite": "^11.0.2",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vitest/browser-playwright": "^5.1.2",
+    "playwright": "^1.50.0",
+    "storybook": "^11.0.2",
+    "typescript": "^6.0.3",
+    "vite": "^7.0.0",
+    "vitest": "^5.1.2"
+  }
+}
